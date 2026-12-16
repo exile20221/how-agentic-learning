@@ -3,11 +3,11 @@
 ## 环境配置
 现在github官方教程当中clone当前项目存入本地中，vscode打开项目进入指定目录创建虚拟环境
 - **创建虚拟环境** 
-![环境配置1](./images/environment.png)
+![环境配置1](./images/envirnment.png)
 -  **完成依赖安装**
-![环境配置1](./images/environment1.png)
+![环境配置1](./images/envirnment1.png)
 -  **完成依赖安装** 
-![环境配置1](./images/environment3.png)
+![环境配置1](./images/envirnment3.png)
 -  **.env文件编辑**完成模型、apikey、tavily等参数设置
 
 ## Agent Loop旅行助手搭建
