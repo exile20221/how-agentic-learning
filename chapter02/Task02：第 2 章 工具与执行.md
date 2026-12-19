@@ -8,7 +8,9 @@
 Harness要组织模型每次收到的信息。当前程序将对话记录与工具结果统一存入messages并发送给模型
 ## 工具接口与调用
 对于新增工具时候，模型需要提供名称用途与参数说明，并为执行程序准备对应函数，因此需要明确一份清晰的工具说明，根据参数规则则可以用JSON Schema来完成，JSON Schema写成程序能够自动检查的规则，用作约定字段、类型等等。
-比parameters = {
+比如
+```
+parameters = {
     "type": "object",
     "properties": {
         "name": {"type": "string", "minLength": 1},
@@ -16,6 +18,7 @@ Harness要组织模型每次收到的信息。当前程序将对话记录与工�
     "required": ["name"],
     "additionalProperties": False,
 }
+```
 properties定义字段及其类型，required指定必填字段，additionalProperties: False 表示不接受未声明的额外字段
 ### 工具登记与统一执行
 完成工具的注册add函数
